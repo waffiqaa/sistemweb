@@ -1,0 +1,255 @@
+/* style.css */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #eef1f6;
+    color: #333;
+}
+
+/* --- Layout Dasar --- */
+.container {
+    width: 90%;
+    max-width: 1300px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Header & Navigasi Atas --- */
+.header {
+    background-color: #004c99;
+    color: white;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px 10px 0 0;
+}
+
+.header .logo {
+    font-size: 1.6em;
+    font-weight: 700;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+}
+
+.nav-right a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    display: flex;
+    align-items: center;
+}
+
+.nav-right a:hover, .nav-right a.active {
+    background-color: #003366;
+}
+
+.nav-right a i {
+    margin-right: 8px;
+}
+
+/* --- Profil Dropdown Sederhana --- */
+.profile-menu button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.1em;
+    cursor: pointer;
+    padding: 8px 10px;
+    border-radius: 50px;
+    transition: background-color 0.3s;
+}
+
+.profile-menu button:hover {
+    background-color: #003366;
+}
+
+/* --- Card/Widget Dashboard --- */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 6px solid;
+}
+
+.card-icon {
+    font-size: 2.5em;
+    padding: 15px;
+    border-radius: 50%;
+    opacity: 0.7;
+}
+
+.card h3 { margin: 0 0 5px 0; font-size: 1em; color: #666; }
+.card .value { font-size: 2.2em; font-weight: 700; color: #333; }
+
+.card.inbox { border-left-color: #28a745; }
+.card.inbox .card-icon { background-color: #e6f6e9; color: #28a745; }
+
+.card.outbox { border-left-color: #ffc107; }
+.card.outbox .card-icon { background-color: #fff9e6; color: #ffc107; }
+
+.card.pending { border-left-color: #dc3545; }
+.card.pending .card-icon { background-color: #fce7e8; color: #dc3545; }
+
+
+/* --- Form Layout (Untuk Input Surat/Login) --- */
+.form-card {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-group input:not([type="file"]),
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-submit i {
+    margin-right: 10px;
+}
+
+.btn-submit:hover {
+    background-color: #0056b3;
+}
+
+/* --- Tabel Data --- */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+
+.data-table th, .data-table td {
+    border: 1px solid #dee2e6;
+    padding: 12px;
+    text-align: left;
+}
+
+.data-table th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    color: #007bff;
+    cursor: pointer;
+    margin: 0 5px;
+    font-size: 1.1em;
+    transition: color 0.2s;
+}
+
+.btn-delete { color: #dc3545; }
+
+
+/* --- Profil Page Styles --- */
+.profile-wrapper {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+.profile-sidebar {
+    flex: 1;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    text-align: center;
+}
+.profile-content {
+    flex: 3;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+.profile-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 4px solid #007bff;
+}
+.info-group {
+    margin-bottom: 15px;
+    padding: 10px 0;
+    border-bottom: 1px dashed #eee;
+    text-align: left;
+}
+.info-group label {
+    font-weight: 600;
+    color: #555;
+    display: block;
+    margin-bottom: 5px;
+}
+.info-group p {
+    margin: 0;
+    font-size: 1.1em;
+    color: #333;
+}
+.btn-change-password {
+    background-color: #ffc107;
+    color: #333;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+}
